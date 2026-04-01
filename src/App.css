@@ -1,0 +1,15 @@
+.customClass{
+
+    font-size: 100px;
+    color: blue;
+}
+
+.labelCustom{
+
+  color: blueviolet;
+}
+
+.customInput{
+
+  min-height: 500px;
+}
